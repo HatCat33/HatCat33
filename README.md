@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <strong>西安电子科技大学</strong> &nbsp; · &nbsp; 西安<br>
-  写智能体，折腾 RAG，偶尔和 CUDA 性能较劲。<br>
   <a href="https://hatcat33.github.io/">个人博客</a> &nbsp; / &nbsp; <a href="https://github.com/HatCat33?tab=repositories">全部项目</a> &nbsp; / &nbsp; <a href="https://hatcat33.github.io/archives/">文章归档</a>
 </p>
 
